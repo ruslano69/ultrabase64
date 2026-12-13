@@ -4,10 +4,10 @@ build-backend = "maturin"
 
 [project]
 name = "ultrabase64"
-version = "1.3.0"
+version = "1.3.1"
 description = "Ultra-fast Base64 encoding/decoding library with SIMD and multithreading support"
 authors = [
-    {name = "Your Name", email = "your.email@example.com"},
+    {name = "Ruslan Omelchenko"},
 ]
 license = {text = "MIT OR Apache-2.0"}
 readme = "README.md"
@@ -24,6 +24,9 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Rust",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Text Processing",
@@ -31,9 +34,9 @@ classifiers = [
 keywords = ["base64", "encoding", "simd", "multithreading", "performance"]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/ultrabase64"
-Repository = "https://github.com/yourusername/ultrabase64"
-Issues = "https://github.com/yourusername/ultrabase64/issues"
+Homepage = "https://github.com/ruslano69/ultrabase64"
+Repository = "https://github.com/ruslano69/ultrabase64"
+Issues = "https://github.com/ruslano69/ultrabase64/issues"
 
 [tool.maturin]
 features = ["pyo3/extension-module"]
