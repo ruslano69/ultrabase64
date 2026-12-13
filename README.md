@@ -65,7 +65,7 @@ Requirements:
 - maturin
 
 ```bash
-git clone https://github.com/yourusername/ultrabase64
+git clone https://github.com/ruslano69/ultrabase64
 cd ultrabase64
 maturin develop --release
 ```
